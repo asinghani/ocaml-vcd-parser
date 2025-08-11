@@ -1,0 +1,8 @@
+(library
+ (name vcd_parser_test)
+ (libraries core hardcaml vcd_parser)
+ (inline_tests
+  (deps
+   (glob_files testdata/*)))
+ (preprocess
+  (pps ppx_jane)))
