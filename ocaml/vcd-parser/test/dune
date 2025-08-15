@@ -1,6 +1,6 @@
 (library
  (name vcd_parser_test)
- (libraries core hardcaml vcd_parser)
+ (libraries core expect_test_helpers_core hardcaml vcd_parser)
  (inline_tests
   (deps
    (glob_files testdata/*)))

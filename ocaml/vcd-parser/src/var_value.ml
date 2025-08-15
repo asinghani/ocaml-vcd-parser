@@ -15,4 +15,5 @@ let to_bits t =
 
 let to_int_exn t = to_bits t |> Bits.to_unsigned_int
 let to_four_state_vector t = t
-let of_string_exn s = Logic.Four_state_vector.of_string s
+let of_string_exn s = s |> String.to_list |> List.map ~f:Logic.Four_state.of_char_exn
+let x ~width = of_string_exn (String.init width ~f:(fun _ -> 'x'))

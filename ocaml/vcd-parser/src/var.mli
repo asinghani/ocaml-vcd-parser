@@ -1,7 +1,7 @@
 open! Core
 
 type t =
-  { name : string list
+  { name : Var_name.t
   ; identifier : string
   ; width : int
   ; signal_type : string

@@ -7,5 +7,6 @@ type t =
   ; timescale : string option
   ; comments : string list
   }
+[@@deriving sexp]
 
 val empty : unit -> t
